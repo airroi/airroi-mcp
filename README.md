@@ -6,6 +6,8 @@
   <p><strong>Short-term rental market data for AI assistants</strong> · Remote · Streamable HTTP · <code>com.airroi/mcp</code></p>
 </div>
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-airroi-airroi-mcp-fa9baca6/badge.svg)](https://www.tensorblock.co/mcp/servers/github-airroi-airroi-mcp-fa9baca6)
+
 ---
 
 AirROI's Airbnb MCP server gives Claude, Codex, Cursor, VS Code and any other Model Context Protocol client **29 tools** for Airbnb and short-term rental market data: occupancy, ADR, RevPAR, revenue percentiles, comparables, revenue estimates, live Airbnb calendars and search rank, and price recommendations. It covers **20M+ listings in 190+ countries** and answers from a maintained dataset, so your assistant never scrapes airbnb.com.
